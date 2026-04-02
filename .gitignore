@@ -1,0 +1,43 @@
+# 📂 PyTorch and Python data
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+
+# 📦 Data Folders (Skipped for GitHub as requested)
+Offroad_Segmentation_Training_Dataset/
+Offroad_Segmentation_testImages/
+uimages/
+
+# 🧩 Large Compressed Files
+*.zip
+*.tar
+*.gz
+*.7z
+runs.zip
+scripts.zip
+segmentation_head_deeplabv3.zip
+
+# 🎨 Output & Visuals
+runs/
+test_results/
+per_class_iou.png
+confusion_matrix.png
+gradient_analysis.png
+all_metrics_curves.png
+evaluation_metrics.txt
+
+# 🏗️ Model Weights
+# (Usually you don't upload large .pth files to GitHub, but keeping the root .pth for reference)
+# !segmentation_head_deeplabv3.pth
+# *.pth
+
+# ⚙️ OS & IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+# 🛠️ Off-road Segmentation Project Dependencies
+# Optimized for real-time inference on AMD/DirectML hardware
+
+torch
+torchvision
+torch-directml  # CRITICAL: For AMD GPU Acceleration
+numpy
+Pillow
+matplotlib
+tqdm
+opencv-python
+argparse
