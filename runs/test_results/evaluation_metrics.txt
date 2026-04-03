@@ -1,0 +1,18 @@
+EVALUATION RESULTS
+==================================================
+Mean IoU:          0.2839
+==================================================
+
+Per-Class IoU:
+----------------------------------------
+  Background          : 0.0000
+  Trees               : 0.1314
+  Lush Bushes         : 0.0001
+  Dry Grass           : 0.4076
+  Dry Bushes          : 0.2791
+  Ground Clutter      : 0.0000
+  Flowers             : 0.0000
+  Logs                : 0.0000
+  Rocks               : 0.2543
+  Landscape           : 0.5452
+  Sky                 : 0.9452

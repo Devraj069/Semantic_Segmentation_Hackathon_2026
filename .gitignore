@@ -22,14 +22,12 @@ runs.zip
 scripts.zip
 segmentation_head_deeplabv3.zip
 
-# 🎨 Output & Visuals
-runs/
-test_results/
-per_class_iou.png
-confusion_matrix.png
-gradient_analysis.png
-all_metrics_curves.png
-evaluation_metrics.txt
+# 🎨 Output & Visuals 
+# (Test results and evaluation summaries are included, but excluding heavy weights and raw masks)
+runs/*.pth
+runs/*.pkl
+runs/test_results/masks/
+runs/test_results/masks_color/
 
 # 🏗️ Model Weights
 # (Usually you don't upload large .pth files to GitHub, but keeping the root .pth for reference)
